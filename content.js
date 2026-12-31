@@ -1,6 +1,6 @@
 // آراء العملاء: الصق البيانات بين علامتي التنصيص (Publishable key بس، مش Secret)
-window.SUPABASE_URL = "https://nuhzidltaqadvrkxlvgl.supabase.co";
-window.SUPABASE_KEY = "sb_publishable_3IKnlxCNQ5kly64dUtQKnQ_rGWDfxqP";
+window.SUPABASE_URL = "https://pgoabnbvkrwgxcjflwyz.supabase.co";
+window.SUPABASE_KEY = "sb_publishable_yJYZzEZ3B8OPoBRv4lDqcw_oEMadZeR";
 
 // ملف مشاريع الموقع. عدّل هنا واحفظ، من غير أي build.
 // الترتيب هنا هو ترتيب العرض. القسم (category) الجديد بيظهر زرار لوحده.
