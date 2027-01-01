@@ -9,7 +9,7 @@ window.PROJECTS = [
   {
     "title": "Personal Brand Series — Nine Posters",
     "category": "Personal Brand",
-    "img": "img/nine-posters-cover.webp",
+    "img": "img/nine-posters-01.webp",
     "gallery": [
       "img/nine-posters-01.webp",
       "img/nine-posters-02.webp",
