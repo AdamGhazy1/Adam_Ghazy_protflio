@@ -82,20 +82,6 @@ window.PROJECTS = [
     "concept": "A stage-curtain scene in deep IEEE blue: the event feels like a celebration show, gold frames and serving dishes add warmth, and the hierarchy goes branch, event, photos, then date."
   },
   {
-    "title": "Faculty of Specific Education — Event Identity",
-    "category": "Student Activities",
-    "img": "img/faculty-cover.webp",
-    "gallery": [
-      "img/faculty-cover.webp",
-      "img/faculty-pass.webp",
-      "img/faculty-lanyard.webp",
-      "img/faculty-lanyard-back.webp",
-      "img/faculty-seal.webp"
-    ],
-    "desc": "An identity for the organizing team of the Student Union at the Faculty of Specific Education, Kafr El Sheikh University, built as one artwork that works as a poster, an organizer pass and a lanyard card without redrawing anything. Four pieces: the organizer pass with my portrait inside a white ring, the lanyard front and back as mockups on a blue strap against concrete, and the union seal alone on the blue field. The seal reads “Student Union, Faculty of Specific Education · Kafr El Sheikh University” in Arabic lettering, the pass is credited “ADAM MOHAMMED GHAZY / ORGANIZER”, and the faculty leadership runs in small caps along the foot: Prof. Dr. Naglaa Hosny Al-Ashraf, Dean of the Faculty; Prof. Dr. Samir Qahouf, Vice Dean for Student Affairs; Dr. Tamer Kamel, Student Activities Coordinator; Mr. Mohamed Omar, Director of Youth Welfare.",
-    "concept": "A flat blue field of diagonal blocks carries a circular seal ringed in gold, and a thin white ring holds the portrait on the pass, so one artwork holds up at poster, pass and lanyard size. Palette: #3B6AB3 base blue, #3B82C4 lighter blue blocks, #CDA254 gold seal ring and handshake, #ADA39C warm grey mockup surface, #FFFFFF white rings and type. Arabic seal lettering sits against English names in serif capitals; the seal stays centred, the name sits beneath it, and the officials run in small caps at the foot of every piece."
-  },
-  {
     "title": "Student Union — ID Card Design",
     "category": "Student Activities",
     "img": "img/union-id-front-mockup.webp",
