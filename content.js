@@ -7,6 +7,105 @@ window.SUPABASE_KEY = "sb_publishable_yJYZzEZ3B8OPoBRv4lDqcw_oEMadZeR";
 // img = صورة الغلاف، gallery = كل صور المشروع. الصور في فولدر img.
 window.PROJECTS = [
   {
+    "title": "Personal Brand Series — Nine Posters",
+    "category": "Personal Brand",
+    "img": "img/nine-posters-cover.webp",
+    "gallery": [
+      "img/nine-posters-01.webp",
+      "img/nine-posters-02.webp",
+      "img/nine-posters-03.webp",
+      "img/nine-posters-04.webp",
+      "img/nine-posters-05.webp",
+      "img/nine-posters-06.webp",
+      "img/nine-posters-07.webp",
+      "img/nine-posters-08.webp",
+      "img/nine-posters-09.webp"
+    ],
+    "desc": "Nine posters about one designer. Each frame puts me inside a different world — a lit doorway in an open field, a wheat field at last light, a bench under an enormous sky, a crowd of silhouettes, a marble colonnade in Alexandria — and lets the typography carry the message: “Open new doors”, “Where graphic design meets motion and visual storytelling”, “إسكندرية”, “صانع الهوية البصرية”. This is not a client campaign: it is a self-portrait series, built to say who I am as a designer, what I work on, and how I build a frame.",
+    "concept": "One warm system, repeated nine times. Signal orange #FF611A on warm paper #FDFAF5, with peach sand #F8D4A6, espresso #5D220C and ink black #140F0F, and a single cool sky grey #9FB7C5 breaking the warmth. Display type is set at poster scale and allowed to cross the figure, so the sentence and the person sit in the same plane; three short phrases run edge to edge across the top of every frame; a thin hand-drawn orange oval holds one short Arabic line under each statement; no footer, every poster ends on the image."
+  },
+  {
+    "title": "THE ABOMINATION — Movie Poster",
+    "category": "Art & Photo Manipulation",
+    "img": "img/abomination-poster.webp",
+    "gallery": [
+      "img/abomination-poster.webp",
+      "img/abomination-before-after.webp"
+    ],
+    "desc": "A cinematic horror movie poster created entirely through photo manipulation. Separate elements — a creature statue, a blood moon, a haunted mansion, and a burning red sky — were composited, relit, and color-graded into one terrifying scene: “Evil has a new face.”",
+    "concept": "The before-and-after board shows the process: raw elements on white become a finished poster through cutting, perspective matching, red rim light, fog, chains, and cinematic typography. The blood moon is the single light source that unifies everything."
+  },
+  {
+    "title": "Kawtshak — Brand Identity",
+    "category": "Kawtshak",
+    "img": "img/kawtshak-brand-board.webp",
+    "gallery": [
+      "img/kawtshak-brand-board.webp",
+      "img/kawtshak-logo.webp",
+      "img/kawtshak-logo-yellow.webp"
+    ],
+    "desc": "A complete visual identity for Kawtshak, a tire brand built on speed, power, and confidence. The identity covers the logo, color system, uniforms, storefront, vehicle branding, billboards, and business cards — one bold language across every touchpoint.",
+    "concept": "The Arabic lettering itself becomes the road: a real tire replaces one letter, small wheels form the dots, and speed lines carry the name forward. Electric yellow #FFD900 on deep black #141414 gives the brand instant recognition day and night."
+  },
+  {
+    "title": "Kawtshak — Social Media Campaign",
+    "category": "Kawtshak",
+    "img": "img/kawtshak-social-1.webp",
+    "gallery": [
+      "img/kawtshak-social-1.webp",
+      "img/kawtshak-social-2.webp",
+      "img/kawtshak-social-3.webp",
+      "img/kawtshak-social-4.webp",
+      "img/kawtshak-social-5.webp"
+    ],
+    "desc": "A social media campaign series for Kawtshak speaking directly to Egyptian drivers in their own dialect: “The right choice starts here”, “A tire that makes a difference in every turn”, and “Why choose Kawtshak?”. Each post sells one clear benefit — variety, quality guarantee, fitting and maintenance, and delivery to your door.",
+    "concept": "One unmistakable system: black and electric yellow, a recurring brand character who talks to the viewer, oversized tires as heroes, and short dialect headlines readable in one second while scrolling."
+  },
+  {
+    "title": "Behind the Graphics — YouTube Thumbnail",
+    "category": "Thumbnails & Illustration",
+    "img": "img/behind-graphics-thumbnail.webp",
+    "gallery": [
+      "img/behind-graphics-thumbnail.webp"
+    ],
+    "desc": "A YouTube thumbnail for the series “Behind the Graphics”, presenting the designer as the host of his own creative world: seated in a studio chair, holding an Adobe book and pen, surrounded by floating Photoshop panels.",
+    "concept": "Built for the click: one huge Arabic headline inside a glowing badge, a confident pose, and a dark cinematic background with teal and violet light leaks. Readable in one second, even at small size."
+  },
+  {
+    "title": "IEEE Kafrelsheikh — Dish Party",
+    "category": "Student Activities",
+    "img": "img/ieee-dish-party.webp",
+    "gallery": [
+      "img/ieee-dish-party.webp"
+    ],
+    "desc": "An event poster for the IEEE Kafrelsheikh Student Branch Dish Party. Framed team photos hang above a banquet table, with the date and time announced in bold type: Tuesday, 1 December, at 12:30 PM.",
+    "concept": "A stage-curtain scene in deep IEEE blue: the event feels like a celebration show, gold frames and serving dishes add warmth, and the hierarchy goes branch, event, photos, then date."
+  },
+  {
+    "title": "Student Union — ID Card Design",
+    "category": "Student Activities",
+    "img": "img/union-id-front-mockup.webp",
+    "gallery": [
+      "img/union-id-front-mockup.webp",
+      "img/union-id-front.webp",
+      "img/union-id-back-mockup.webp",
+      "img/union-id-back.webp"
+    ],
+    "desc": "An organizer ID card for the Students’ Union of the Faculty of Specific Education, Kafr El-Sheikh University, shown flat and as a lanyard mockup, front and back. The front carries the photo, name, and role; the back carries the union emblem and faculty leadership names.",
+    "concept": "Diagonal blue geometry in the university palette, a bold white ring framing the portrait, and the three official logos kept exact and untouched at the top. Clean, official, and instantly recognizable from a distance."
+  },
+  {
+    "title": "EYE Kafr El-Sheikh — Social Campaign",
+    "category": "Student Activities",
+    "img": "img/eye-guess-speaker.webp",
+    "gallery": [
+      "img/eye-guess-speaker.webp",
+      "img/eye-letter.webp"
+    ],
+    "desc": "Social media designs for EYE Kafr El-Sheikh, part of the Egyptian Youth Entities under the Ministry of Youth and Sports: a “Guess the Speaker” teaser and a motivational letter post, “My dear… do not despair, the dream is not far.”",
+    "concept": "One deep-blue identity, two emotions: mystery through a veiled chair and glowing question marks, and warmth through a handwritten letter pulled from an envelope. Curiosity first, then connection."
+  },
+  {
     "title": "Akar — Real Estate Campaign",
     "category": "Real Estate",
     "img": "img/akar-future-address.webp",
@@ -23,32 +122,6 @@ window.PROJECTS = [
     ],
     "desc": "A nine-poster premium real-estate advertising campaign in emerald green: “Give your future an address”, “Your key to limitless opportunities”, “A vision that creates the future”, “A partnership you can trust”, “We build today and create lasting value”, and “From an idea to a door you open yourself”. Every poster sells the same promise — a better life starts here.",
     "concept": "Emerald green signals wealth and trust, clean negative space is left for Arabic typography, and light itself becomes the product: the home glows, the gateway glows, the future glows."
-  },
-  {
-    "title": "Kawtshak — Brand Identity",
-    "category": "Kawtshak Brand Identity",
-    "img": "img/kawtshak-brand-board.webp",
-    "gallery": [
-      "img/kawtshak-brand-board.webp",
-      "img/kawtshak-logo.webp",
-      "img/kawtshak-logo-yellow.webp"
-    ],
-    "desc": "A complete visual identity for Kawtshak, a tire brand built on speed, power, and confidence. The identity covers the logo, color system, uniforms, storefront, vehicle branding, billboards, and business cards — one bold language across every touchpoint.",
-    "concept": "The Arabic lettering itself becomes the road: a real tire replaces one letter, small wheels form the dots, and speed lines carry the name forward. Electric yellow #FFD900 on deep black #141414 gives the brand instant recognition day and night."
-  },
-  {
-    "title": "Kawtshak — Social Media Campaign",
-    "category": "Kawtshak Social Media",
-    "img": "img/kawtshak-social-1.webp",
-    "gallery": [
-      "img/kawtshak-social-1.webp",
-      "img/kawtshak-social-2.webp",
-      "img/kawtshak-social-3.webp",
-      "img/kawtshak-social-4.webp",
-      "img/kawtshak-social-5.webp"
-    ],
-    "desc": "A social media campaign series for Kawtshak speaking directly to Egyptian drivers in their own dialect: “The right choice starts here”, “A tire that makes a difference in every turn”, and “Why choose Kawtshak?”. Each post sells one clear benefit — variety, quality guarantee, fitting and maintenance, and delivery to your door.",
-    "concept": "One unmistakable system: black and electric yellow, a recurring brand character who talks to the viewer, oversized tires as heroes, and short dialect headlines readable in one second while scrolling."
   },
   {
     "title": "SUPER POWER — Brand & Campaign",
@@ -108,19 +181,29 @@ window.PROJECTS = [
     "concept": "High-angle shot inside a neon-blue pharmacy, an electric lightning bolt and a rotating “Review” ribbon wrap the pharmacist, turning customer messages into the hero of the design."
   },
   {
-    "title": "THE ABOMINATION — Movie Poster",
-    "category": "Art",
-    "img": "img/abomination-poster.webp",
+    "title": "ADAM GHAZY — Personal Brand",
+    "category": "Personal Brand",
+    "img": "img/adam-ghazy-banner.webp",
     "gallery": [
-      "img/abomination-poster.webp",
-      "img/abomination-before-after.webp"
+      "img/adam-ghazy-banner.webp",
+      "img/ag-logo.webp"
     ],
-    "desc": "A cinematic horror movie poster created entirely through photo manipulation. Separate elements — a creature statue, a blood moon, a haunted mansion, and a burning red sky — were composited, relit, and color-graded into one terrifying scene: “Evil has a new face.”",
-    "concept": "The before-and-after board shows the process: raw elements on white become a finished poster through cutting, perspective matching, red rim light, fog, chains, and cinematic typography. The blood moon is the single light source that unifies everything."
+    "desc": "My own personal brand: an oversized ADAM GHAZY banner in black and white with the line “The toughest graphic designer in your town”, plus the AG monogram logo in white and electric blue.",
+    "concept": "Typography is the hero: ADAM solid, GHAZY outlined, with my portrait cutting through the letters. The AG mark merges both initials into one sharp geometric sign that works at any size."
+  },
+  {
+    "title": "GHAZY STORE — Loyalty Card",
+    "category": "Store",
+    "img": "img/ghazy-store-card.webp",
+    "gallery": [
+      "img/ghazy-store-card.webp"
+    ],
+    "desc": "A double-sided loyalty stamp card for GHAZY STORE, a cosmetics shop: collect 10 stamps to win a gift or a discount. The back carries a QR code, Facebook page, WhatsApp group, and phone number.",
+    "concept": "Clean white card, blue line icons of makeup tools in the corners, and numbered stamp circles that make progress feel like a game. Presented as a realistic mockup on black."
   },
   {
     "title": "WHY? — Digital Art Series",
-    "category": "Art",
+    "category": "Art & Photo Manipulation",
     "img": "img/why-digital-art.webp",
     "gallery": [
       "img/why-digital-art.webp",
@@ -132,7 +215,7 @@ window.PROJECTS = [
   },
   {
     "title": "Honshaya — Illustration Poster",
-    "category": "Memes & Thumbnails",
+    "category": "Thumbnails & Illustration",
     "img": "img/honshaya-poster.webp",
     "gallery": [
       "img/honshaya-poster.webp"
@@ -142,7 +225,7 @@ window.PROJECTS = [
   },
   {
     "title": "Ghazy — Educational Thumbnails",
-    "category": "Memes & Thumbnails",
+    "category": "Thumbnails & Illustration",
     "img": "img/geometry-thumbnail.webp",
     "gallery": [
       "img/geometry-thumbnail.webp",
@@ -150,70 +233,5 @@ window.PROJECTS = [
     ],
     "desc": "High-energy educational thumbnails for teacher Ghazy: “The Last Party — Geometry, exam night” for third-year prep students, styled like a mafia movie poster, and a teaser poster asking “What do you think Ghazy will do?” surrounded by 3D question marks.",
     "concept": "Full red backgrounds, a huge smiling face in the center, and two-line dialect headlines with thick outlines. Built to stop the scroll and be read instantly at thumbnail size."
-  },
-  {
-    "title": "Behind the Graphics — YouTube Thumbnail",
-    "category": "Memes & Thumbnails",
-    "img": "img/behind-graphics-thumbnail.webp",
-    "gallery": [
-      "img/behind-graphics-thumbnail.webp"
-    ],
-    "desc": "A YouTube thumbnail for the series “Behind the Graphics”, presenting the designer as the host of his own creative world: seated in a studio chair, holding an Adobe book and pen, surrounded by floating Photoshop panels.",
-    "concept": "Built for the click: one huge Arabic headline inside a glowing badge, a confident pose, and a dark cinematic background with teal and violet light leaks. Readable in one second, even at small size."
-  },
-  {
-    "title": "IEEE Kafrelsheikh — Dish Party",
-    "category": "Student Activities",
-    "img": "img/ieee-dish-party.webp",
-    "gallery": [
-      "img/ieee-dish-party.webp"
-    ],
-    "desc": "An event poster for the IEEE Kafrelsheikh Student Branch Dish Party. Framed team photos hang above a banquet table, with the date and time announced in bold type: Tuesday, 1 December, at 12:30 PM.",
-    "concept": "A stage-curtain scene in deep IEEE blue: the event feels like a celebration show, gold frames and serving dishes add warmth, and the hierarchy goes branch, event, photos, then date."
-  },
-  {
-    "title": "Student Union — ID Card Design",
-    "category": "Student Activities",
-    "img": "img/union-id-front-mockup.webp",
-    "gallery": [
-      "img/union-id-front-mockup.webp",
-      "img/union-id-front.webp",
-      "img/union-id-back-mockup.webp",
-      "img/union-id-back.webp"
-    ],
-    "desc": "An organizer ID card for the Students’ Union of the Faculty of Specific Education, Kafr El-Sheikh University, shown flat and as a lanyard mockup, front and back. The front carries the photo, name, and role; the back carries the union emblem and faculty leadership names.",
-    "concept": "Diagonal blue geometry in the university palette, a bold white ring framing the portrait, and the three official logos kept exact and untouched at the top. Clean, official, and instantly recognizable from a distance."
-  },
-  {
-    "title": "EYE Kafr El-Sheikh — Social Campaign",
-    "category": "Student Activities",
-    "img": "img/eye-guess-speaker.webp",
-    "gallery": [
-      "img/eye-guess-speaker.webp",
-      "img/eye-letter.webp"
-    ],
-    "desc": "Social media designs for EYE Kafr El-Sheikh, part of the Egyptian Youth Entities under the Ministry of Youth and Sports: a “Guess the Speaker” teaser and a motivational letter post, “My dear… do not despair, the dream is not far.”",
-    "concept": "One deep-blue identity, two emotions: mystery through a veiled chair and glowing question marks, and warmth through a handwritten letter pulled from an envelope. Curiosity first, then connection."
-  },
-  {
-    "title": "ADAM GHAZY — Personal Brand",
-    "category": "Personal & Store",
-    "img": "img/adam-ghazy-banner.webp",
-    "gallery": [
-      "img/adam-ghazy-banner.webp",
-      "img/ag-logo.webp"
-    ],
-    "desc": "My own personal brand: an oversized ADAM GHAZY banner in black and white with the line “The toughest graphic designer in your town”, plus the AG monogram logo in white and electric blue.",
-    "concept": "Typography is the hero: ADAM solid, GHAZY outlined, with my portrait cutting through the letters. The AG mark merges both initials into one sharp geometric sign that works at any size."
-  },
-  {
-    "title": "GHAZY STORE — Loyalty Card",
-    "category": "Personal & Store",
-    "img": "img/ghazy-store-card.webp",
-    "gallery": [
-      "img/ghazy-store-card.webp"
-    ],
-    "desc": "A double-sided loyalty stamp card for GHAZY STORE, a cosmetics shop: collect 10 stamps to win a gift or a discount. The back carries a QR code, Facebook page, WhatsApp group, and phone number.",
-    "concept": "Clean white card, blue line icons of makeup tools in the corners, and numbered stamp circles that make progress feel like a game. Presented as a realistic mockup on black."
   }
 ];
