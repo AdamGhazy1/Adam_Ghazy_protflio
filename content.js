@@ -21,7 +21,7 @@ window.PROJECTS = [
       "img/nine-posters-08.webp",
       "img/nine-posters-09.webp"
     ],
-    "desc": "Nine posters about one designer. Each frame puts me inside a different world — a lit doorway in an open field, a wheat field at last light, a bench under an enormous sky, a crowd of silhouettes, a marble colonnade in Alexandria — and lets the typography carry the message: “Open new doors”, “Where graphic design meets motion and visual storytelling”, “إسكندرية”, “صانع الهوية البصرية”. This is not a client campaign: it is a self-portrait series, built to say who I am as a designer, what I work on, and how I build a frame.",
+    "desc": "Nine posters about one designer. Each frame puts me inside a different world — a lit doorway in an open field, a wheat field at last light, a bench under an enormous sky, a crowd of silhouettes, a marble colonnade in Alexandria — and lets the typography carry the message: “Open new doors”, “Where graphic design meets motion and visual storytelling”, “Alexandria”, “Maker of the visual identity”. This is not a client campaign: it is a self-portrait series, built to say who I am as a designer, what I work on, and how I build a frame.",
     "concept": "One warm system, repeated nine times. Signal orange #FF611A on warm paper #FDFAF5, with peach sand #F8D4A6, espresso #5D220C and ink black #140F0F, and a single cool sky grey #9FB7C5 breaking the warmth. Display type is set at poster scale and allowed to cross the figure, so the sentence and the person sit in the same plane; three short phrases run edge to edge across the top of every frame; a thin hand-drawn orange oval holds one short Arabic line under each statement; no footer, every poster ends on the image."
   },
   {
