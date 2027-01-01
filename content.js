@@ -7,6 +7,23 @@ window.SUPABASE_KEY = "sb_publishable_yJYZzEZ3B8OPoBRv4lDqcw_oEMadZeR";
 // img = صورة الغلاف، gallery = كل صور المشروع. الصور في فولدر img.
 window.PROJECTS = [
   {
+    "title": "KEMET — Perfume Campaign",
+    "category": "Perfume",
+    "img": "img/kemet-pharaoh.webp",
+    "gallery": [
+      "img/kemet-pharaoh.webp",
+      "img/kemet-legacy.webp",
+      "img/kemet-scent.webp",
+      "img/kemet-chariot-eclipse.webp",
+      "img/kemet-sword.webp",
+      "img/kemet-temple.webp",
+      "img/kemet-tomb-corridor.webp"
+    ],
+    "coverFit": "contain",
+    "desc": "An advertising campaign for KEMET, a perfume built on ancient Egypt. Seven pieces, one argument: this scent outlived the pharaohs. The square glass flacon, faceted gold cap and amber juice never change; only the world around it does. A pharaoh in a striped nemes headdress holds the bottle out toward the lens under a sunset sky. A bandaged mummy in the same headdress stands in a painted tomb chamber holding the bottle to its chest under “THE LEGACY NEVER DIES”. A second mummy lies inside its open sarcophagus, its wrapped hands holding the bottle on its chest, under “A SCENT THAT SURVIVED TIME”. The bottle stands in a hieroglyph-covered war chariot in front of a pyramid while a total eclipse burns behind it, with “وُلد من قوة معرفة” above. A winged sword drives point-down into the bottle’s cap on a gilded plinth under “إرث وُلد ليُخلد”. A close crop of an armoured arm and a black glove offers the bottle through a torch-lit colonnade. And in a narrow tomb corridor the bottle floats in the gold light with the calligraphic logo hovering above it and the brand’s phone line, 01011517656, in the corner.",
+    "concept": "Gold on black, lit like a torch-lit excavation. Near-black #0A0603, ochre #6B3A00 (the flat field of the sword poster), bronze #BE7938 in the tomb walls, amber #EAAE4C in the glass, gold #F3A634 on the lettering and the logo, warm cream #F6C493 in the sky, and one cold note, chrome #E6EBE7, in the metallic English capitals. The type runs in two registers: Arabic calligraphy carries the emotional line, chrome serif capitals in English carry the statement, and the calligraphic mark, crowned by a diamond-topped arch, is stamped in gold at the top of every frame. The same flacon appears in all seven pieces, same silhouette and same gold cap, so the eye finds the product before it reads a word."
+  },
+  {
     "title": "Personal Brand Series — Nine Posters",
     "category": "Personal Brand",
     "img": "img/nine-posters-01.webp",
