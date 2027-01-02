@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adamghazy1.github.io/Adam_Ghazy_protflio/sitemap.xml
