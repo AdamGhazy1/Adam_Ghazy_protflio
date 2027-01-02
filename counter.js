@@ -60,8 +60,8 @@
   }
 
   function start() {
-    if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 2500 });
-    else setTimeout(run, 1200);
+    /* بعد ما الصفحة تخلص ترسم، من غير ما نعطّلها */
+    setTimeout(run, 700);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
   else start();
