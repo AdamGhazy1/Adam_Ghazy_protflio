@@ -11,10 +11,10 @@
     var wrap = document.createElement("div");
     wrap.id = "visitor-count";
     wrap.setAttribute("style",
-      "display:flex;justify-content:center;align-items:center;gap:10px;" +
-      "padding:26px 20px 34px;background:#0B0B0D;border-top:1px solid rgba(245,245,245,.14);" +
+      "display:flex;justify-content:center;align-items:center;gap:9px;" +
+      "padding:2px 20px 26px;background:transparent;" +
       "font-family:'Space Grotesk',-apple-system,Segoe UI,Roboto,Arial,sans-serif;" +
-      "font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A5A5AD;opacity:.75");
+      "font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A5A5AD;opacity:.62");
     var label = document.createElement("span");
     label.setAttribute("lang", "ar");
     label.setAttribute("dir", "rtl");
@@ -24,8 +24,11 @@
     sep.setAttribute("aria-hidden", "true");
     sep.textContent = "·";
     var num = document.createElement("span");
-    num.setAttribute("style", "font-variant-numeric:tabular-nums;letter-spacing:.12em");
-    try { num.textContent = n.toLocaleString("en-US"); } catch (e) { num.textContent = String(n); }
+    num.setAttribute("lang", "en");
+    num.setAttribute("dir", "ltr");
+    num.setAttribute("style", "font-family:'Space Grotesk',-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.12em");
+    var digits = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    num.textContent = digits;
     wrap.appendChild(label); wrap.appendChild(sep); wrap.appendChild(num);
     document.body.appendChild(wrap);
   }
