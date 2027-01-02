@@ -1,7 +1,7 @@
 /* سطر عربي واحد في قسم About + نص عربي في alt صور المشاريع.
    النصوص نفسها في content-ar.js — عدّل هناك. */
 (function () {
-  var AR_ABOUT = "مصمم جرافيك في الإسكندرية، أعمل على الهوية البصرية وحملات السوشيال ميديا وتصميم البوسترات والفوتومانيبيوليشن، وأدرس الفنون الرقمية بكلية التربية النوعية جامعة كفر الشيخ.";
+  var AR_ABOUT = "مصمم جرافيك في الإسكندرية: هوية بصرية، حملات سوشيال ميديا، بوسترات وفوتومانيبيوليشن.";
 
   function addLine() {
     var about = document.getElementById("about");
@@ -19,7 +19,7 @@
     el.setAttribute("lang", "ar");
     el.setAttribute("dir", "rtl");
     el.className = "mt-5 max-w-xl leading-relaxed text-[var(--silver)]";
-    el.setAttribute("style", "font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic',sans-serif;font-size:15px;line-height:1.95;text-align:right");
+    el.setAttribute("style", "font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic',sans-serif;font-size:14px;line-height:1.9;text-align:left");
     el.textContent = AR_ABOUT;
     target.parentNode.insertBefore(el, target.nextSibling);
     return true;
